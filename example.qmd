@@ -1,9 +1,7 @@
 ---
 title: "Jot Example"
+format: typst
+jot: jot.yaml
 ---
 
-## Heading
-
-{{< jot >}}
-
-
+The estimated value is {{< jot estimate >}}.
