@@ -1,0 +1,9 @@
+---
+title: "Jot Example"
+---
+
+## Heading
+
+{{< jot >}}
+
+
